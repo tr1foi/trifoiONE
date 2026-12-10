@@ -20,6 +20,6 @@ Poți vedea jocurile active în **Activity** și poți elimina un joc din listă
 - **W / A / S / D** pentru navigare
 - **Space** pentru activare
 - **Esc** pentru întoarcere sau închidere
-- *SPACE+I** pentru ghidare
+- **SPACE+I** pentru ghidare
 
 Legenda comenzilor se află în colțul din dreapta jos.
