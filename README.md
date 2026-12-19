@@ -7,12 +7,6 @@ Continuăm dezvoltarea aplicației pentru a vă oferi o experiență cât mai mo
 🎄 Christmas Edition
 Bucură-te de atmosfera sărbătorilor printr-o interfață festivă, elemente decorative animate și efecte vizuale de iarnă.
 
-💚 100% GRATUIT
-Am luat decizia ca trifoiONE să rămână o aplicație complet gratuită.
-- Fără abonamente.
-- Fără microtranzacții.
-- Fără funcționalități contra cost.
-- Fără reclame.
 🔮 Ce urmează?
 Lucrăm în continuare la extinderea integrărilor Steam și Discord, îmbunătățirea performanței și dezvoltarea unor funcționalități noi.
 
