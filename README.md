@@ -1,25 +1,29 @@
-# trifoi-Quest
-discord orbs farm
+🍀 trifoiONE — Update v3.4.1
+@everyone
 
-trifoi Quest este o aplicație pentru Windows care îți permite să gestionezi lista de jocuri și activitatea Discord dintr-o interfață controlată din tastatură.
+Suntem bucuroși să vă anunțăm noua versiune trifoiONE v3.4.1! 🚀
+
+Continuăm dezvoltarea aplicației pentru a vă oferi o experiență cât mai modernă, intuitivă și accesibilă.
+
+🎄 Christmas Edition
+Bucură-te de atmosfera sărbătorilor printr-o interfață festivă, elemente decorative animate și efecte vizuale de iarnă.
+
+💚 100% GRATUIT
+Am luat decizia ca trifoiONE să rămână o aplicație complet gratuită.
+- Fără abonamente.
+- Fără microtranzacții.
+- Fără funcționalități contra cost.
+- Fără reclame.
+🔮 Ce urmează?
+Lucrăm în continuare la extinderea integrărilor Steam și Discord, îmbunătățirea performanței și dezvoltarea unor funcționalități noi.
+
+🐛 Dacă întâmpinați probleme sau aveți sugestii, vă încurajăm să le transmiteți în canalul dedicat de suport.
+
+Vă mulțumim pentru susținere și feedback! 
+
+🍀 trifoiONE — All your platforms. One place.
 
 ## Instalare
 
 Descarcă installerul Windows x64 din [Releases](https://github.com/tr1foi/trifoi-Quest/releases) și rulează-l. Aplicația verifică automat dacă există actualizări la pornire.
 
-## Cum se folosește
-
-1. Caută un joc în **Search** și adaugă-l în **Your games**.
-2. Selectează jocul în **Games** și apasă **Play**.
-3. Dacă Discord nu este deja conectat pentru jocul selectat, apasă **Connect Discord**. Lansarea pornește după confirmarea conexiunii.
-
-Poți vedea jocurile active în **Activity** și poți elimina un joc din listă cu **X**.
-
-## Comenzi
-
-- **W / A / S / D** pentru navigare
-- **Space** pentru activare
-- **Esc** pentru întoarcere sau închidere
-- **SPACE+I** pentru ghidare
-
-Legenda comenzilor se află în colțul din dreapta jos.
