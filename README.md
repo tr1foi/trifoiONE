@@ -1,5 +1,4 @@
 🍀 trifoiONE — Update v3.4.1
-@everyone
 
 Suntem bucuroși să vă anunțăm noua versiune trifoiONE v3.4.1! 🚀
 
